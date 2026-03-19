@@ -1,0 +1,7 @@
+Triangle 20 0
+Carre 16 0
+Rectangle 20 0
+Cercle 12.5664 0
+Cube 216 216
+Parallelepipede 94 60
+Sphere 113.097 113.097
